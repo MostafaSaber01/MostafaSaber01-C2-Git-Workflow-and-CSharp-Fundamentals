@@ -21,6 +21,9 @@ else
     errorMessage = "Returned products value cannot exceed gross monthly sales.";
 }
 
+// Target Achievement
+decimal targetAchievement = netSales / monthlyTarget * 100m;
+
 // Output
 if (isValid)
 {
