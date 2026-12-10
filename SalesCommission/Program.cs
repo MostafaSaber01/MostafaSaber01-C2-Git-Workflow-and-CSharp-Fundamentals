@@ -1,4 +1,5 @@
-﻿// Employee and Sales Data
+﻿
+// Employee and Sales Data
 string employeeName = "Mona Adel";
 decimal basicMonthlySalary = 8000m;
 decimal grossMonthlySales = 210000m;
@@ -6,19 +7,35 @@ decimal returnedProductsValue = 6000m;
 decimal monthlyTarget = 120000m;
 
 // Validation
-bool isValid = grossMonthlySales >= returnedProductsValue;
+bool isValid = true;
 string errorMessage = "";
 
 // Net Sales Calculation
 decimal netSales = 0m;
 
-if (isValid)
+if (basicMonthlySalary < 0)
 {
-    netSales = grossMonthlySales - returnedProductsValue;
+    isValid = false;
+    errorMessage = "Error: Basic salary cannot be negative.";
+}
+else if (grossMonthlySales < 0)
+{
+    isValid = false;
+    errorMessage = "Error: Gross sales cannot be negative.";
+}
+else if (returnedProductsValue < 0)
+{
+    isValid = false;
+    errorMessage = "Error: Returned products value cannot be negative.";
+}
+else if (returnedProductsValue > grossMonthlySales)
+{
+    isValid = false;
+    errorMessage = "Error: Returned products value cannot exceed gross sales.";
 }
 else
 {
-    errorMessage = "Returned products value cannot exceed gross monthly sales.";
+    netSales = grossMonthlySales - returnedProductsValue;
 }
 
 // Output
