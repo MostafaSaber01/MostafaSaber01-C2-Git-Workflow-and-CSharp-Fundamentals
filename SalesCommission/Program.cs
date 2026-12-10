@@ -1,5 +1,5 @@
 ﻿
-// Employee and Sales Data
+ // Employee and Sales Data
 string employeeName = "Mona Adel";
 decimal basicMonthlySalary = 8000m;
 decimal grossMonthlySales = 210000m;
@@ -44,35 +44,44 @@ else
 }
 
 // Target Achievement
-decimal targetAchievement = netSales / monthlyTarget * 100m;
+decimal targetAchievement = 0m;
 
 // Commission Calculation
 decimal commissionRate = 0m;
+decimal originalCommission = 0m;
 
-if (targetAchievement < 50m)
+if (isValid)
 {
-    commissionRate = 0m;
-}
-else if (targetAchievement < 100m)
-{
-    commissionRate = 0.02m;
-}
-else if (targetAchievement < 150m)
-{
-    commissionRate = 0.05m;
-}
-else
-{
-    commissionRate = 0.08m;
-}
+    targetAchievement = netSales / monthlyTarget * 100m;
 
-decimal originalCommission = netSales * commissionRate;
+    if (targetAchievement < 50m)
+    {
+        commissionRate = 0m;
+    }
+    else if (targetAchievement < 100m)
+    {
+        commissionRate = 0.02m;
+    }
+    else if (targetAchievement < 150m)
+    {
+        commissionRate = 0.05m;
+    }
+    else
+    {
+        commissionRate = 0.08m;
+    }
+
+    originalCommission = netSales * commissionRate;
+}
 
 // Output
 if (isValid)
 {
     Console.WriteLine("Employee Name: " + employeeName);
     Console.WriteLine("Net Sales: " + netSales + " EGP");
+    Console.WriteLine("Target Achievement: " + targetAchievement + "%");
+    Console.WriteLine("Commission Rate: " + (commissionRate * 100m) + "%");
+    Console.WriteLine("Original Commission: " + originalCommission + " EGP");
 }
 else
 {
