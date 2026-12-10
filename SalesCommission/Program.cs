@@ -95,6 +95,11 @@ if (isValid)
     Console.WriteLine("SALES REPORT");
     Console.WriteLine("Employee Name: " + employeeName);
     Console.WriteLine("Basic Monthly Salary: " + basicMonthlySalary + " EGP");
+    Console.WriteLine("Gross Sales: " + grossMonthlySales + " EGP");
+    Console.WriteLine("Returned Products: " + returnedProductsValue + " EGP");
+    Console.WriteLine("Net Sales: " + netSales + " EGP");
+    Console.WriteLine("Monthly Target: " + monthlyTarget + " EGP");
+    Console.WriteLine("Target Achievement: " + targetAchievement + "%");
 }
 else
 {
