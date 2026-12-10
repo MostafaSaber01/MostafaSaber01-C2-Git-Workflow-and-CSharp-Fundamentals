@@ -92,11 +92,9 @@ if (isValid)
 // Output
 if (isValid)
 {
+    Console.WriteLine("SALES REPORT");
     Console.WriteLine("Employee Name: " + employeeName);
-    Console.WriteLine("Net Sales: " + netSales + " EGP");
-    Console.WriteLine("Target Achievement: " + targetAchievement + "%");
-    Console.WriteLine("Commission Rate: " + (commissionRate * 100m) + "%");
-    Console.WriteLine("Original Commission: " + originalCommission + " EGP");
+    Console.WriteLine("Basic Monthly Salary: " + basicMonthlySalary + " EGP");
 }
 else
 {
