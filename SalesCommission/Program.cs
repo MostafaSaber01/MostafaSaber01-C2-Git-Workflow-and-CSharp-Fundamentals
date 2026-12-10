@@ -49,6 +49,9 @@ decimal targetAchievement = 0m;
 // Commission Calculation
 decimal commissionRate = 0m;
 decimal originalCommission = 0m;
+decimal returnRate = 0m;
+decimal commissionDeduction = 0m;
+decimal finalCommission = 0m;
 
 if (isValid)
 {
@@ -72,6 +75,18 @@ if (isValid)
     }
 
     originalCommission = netSales * commissionRate;
+    returnRate = returnedProductsValue / grossMonthlySales * 100m;
+
+    if (returnRate > 10m)
+    {
+        commissionDeduction = originalCommission * 0.50m;
+    }
+    else
+    {
+        commissionDeduction = 0m;
+    }
+
+    finalCommission = originalCommission - commissionDeduction;
 }
 
 // Output
