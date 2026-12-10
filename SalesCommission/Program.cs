@@ -100,6 +100,11 @@ if (isValid)
     Console.WriteLine("Net Sales: " + netSales + " EGP");
     Console.WriteLine("Monthly Target: " + monthlyTarget + " EGP");
     Console.WriteLine("Target Achievement: " + targetAchievement + "%");
+    Console.WriteLine("Return Rate: " + returnRate + "%");
+    Console.WriteLine("Commission Rate: " + (commissionRate * 100m) + "%");
+    Console.WriteLine("Original Commission: " + originalCommission + " EGP");
+    Console.WriteLine("Commission Deduction: " + commissionDeduction + " EGP");
+    Console.WriteLine("Final Commission: " + finalCommission + " EGP");
 }
 else
 {
