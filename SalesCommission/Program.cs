@@ -45,6 +45,7 @@ else
 
 // Target Achievement
 decimal targetAchievement = 0m;
+string performanceStatus = "";
 
 // Commission Calculation
 decimal commissionRate = 0m;
@@ -58,6 +59,23 @@ decimal finalMonthlyCompensation = 0m;
 if (isValid)
 {
     targetAchievement = netSales / monthlyTarget * 100m;
+
+    if (targetAchievement >= 150m)
+    {
+        performanceStatus = "Outstanding";
+    }
+    else if (targetAchievement >= 100m)
+    {
+        performanceStatus = "Target Achieved";
+    }
+    else if (targetAchievement >= 50m)
+    {
+        performanceStatus = "Below Target";
+    }
+    else
+    {
+        performanceStatus = "Needs Improvement";
+    }
 
     if (targetAchievement < 50m)
     {
@@ -116,6 +134,7 @@ if (isValid)
     Console.WriteLine("Net Sales: " + netSales + " EGP");
     Console.WriteLine("Monthly Target: " + monthlyTarget + " EGP");
     Console.WriteLine("Target Achievement: " + targetAchievement + "%");
+    Console.WriteLine("Performance Status: " + performanceStatus);
     Console.WriteLine("Return Rate: " + returnRate + "%");
     Console.WriteLine("Commission Rate: " + (commissionRate * 100m) + "%");
     Console.WriteLine("Original Commission: " + originalCommission + " EGP");
