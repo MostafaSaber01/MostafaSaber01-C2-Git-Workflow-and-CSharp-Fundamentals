@@ -108,7 +108,7 @@ if (isValid)
 // Output
 if (isValid)
 {
-    Console.WriteLine("MONTHLY COMPENSATION REPORT");
+    Console.WriteLine("MONTHLY SALES COMPENSATION REPORT");
     Console.WriteLine("Employee Name: " + employeeName);
     Console.WriteLine("Basic Monthly Salary: " + basicMonthlySalary + " EGP");
     Console.WriteLine("Gross Sales: " + grossMonthlySales + " EGP");
