@@ -52,6 +52,8 @@ decimal originalCommission = 0m;
 decimal returnRate = 0m;
 decimal commissionDeduction = 0m;
 decimal finalCommission = 0m;
+decimal performanceBonus = 0m;
+decimal finalMonthlyCompensation = 0m;
 
 if (isValid)
 {
@@ -94,6 +96,13 @@ if (isValid)
     }
 
     finalCommission = originalCommission - commissionDeduction;
+
+    if (targetAchievement >= 150m && returnRate <= 5m)
+    {
+        performanceBonus = 2000m;
+    }
+
+    finalMonthlyCompensation = basicMonthlySalary + finalCommission + performanceBonus;
 }
 
 // Output
@@ -112,6 +121,8 @@ if (isValid)
     Console.WriteLine("Original Commission: " + originalCommission + " EGP");
     Console.WriteLine("Commission Deduction: " + commissionDeduction + " EGP");
     Console.WriteLine("Final Commission: " + finalCommission + " EGP");
+    Console.WriteLine("Performance Bonus: " + performanceBonus + " EGP");
+    Console.WriteLine("Final Monthly Compensation: " + finalMonthlyCompensation + " EGP");
 }
 else
 {
