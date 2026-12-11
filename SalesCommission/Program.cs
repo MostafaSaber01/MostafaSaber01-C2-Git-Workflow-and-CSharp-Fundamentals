@@ -75,7 +75,14 @@ if (isValid)
     }
 
     originalCommission = netSales * commissionRate;
-    returnRate = returnedProductsValue / grossMonthlySales * 100m;
+    if (grossMonthlySales == 0m)
+    {
+        returnRate = 0m;
+    }
+    else
+    {
+        returnRate = returnedProductsValue / grossMonthlySales * 100m;
+    }
 
     if (returnRate > 10m)
     {
