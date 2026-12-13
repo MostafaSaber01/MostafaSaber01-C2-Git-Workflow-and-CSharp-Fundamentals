@@ -117,7 +117,7 @@ if (isValid)
 
     if (targetAchievement >= 150m && returnRate <= 5m)
     {
-        performanceBonus = 3000m;
+        performanceBonus = 2000m;
     }
 
     finalMonthlyCompensation = basicMonthlySalary + finalCommission + performanceBonus;
